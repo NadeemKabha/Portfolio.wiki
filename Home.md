@@ -37,7 +37,6 @@ will severely limit you. For instance, alpha-vantage allows you to only query on
 You need:
 • You need a provider which allows you to query at least 25 tickers in two minutes for this task.
 • Again, use of yahoo finance is suggested due to simplicity and as it is free. REQUIRED VALIDATION:
-● The course staff will not try deliberately to make your code fail. All input will make sense and won’t contain errors.
 ● However, in real life errors do occur. In our case potential issues may arise due to problematic internet connection, or missing data in the server.
 ● If any of the following occurs:
 ○ You request data from the server and receive any exception
